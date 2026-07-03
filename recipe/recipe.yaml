@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: displayhooks
-  version: "0.0.6"
+  version: "0.0.7"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/displayhooks-${{ version }}.tar.gz
-  sha256: 38e77bc26fc425dd10a949017b23aebc0629d60d7b1c309bc160619cf7afa775
+  sha256: aa02d6df869cc48acb6f0c373fed298ad0a59ca8d14bc0bd3679993b2a3131ff
 
 build:
   number: 0
